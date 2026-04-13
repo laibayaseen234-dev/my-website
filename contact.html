@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kingston Community Health Centers</title>
+  <meta name="description" content="Get in touch with Kingston Community Health Centers. We're here to answer your questions and connect you with support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-mark">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+        </div>
+        <div class="navbar__logo-text">
+          <span>Kingston Community</span>
+          <span>Health Centers</span>
+        </div>
+      </a>
+
+      <ul class="navbar__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <div class="navbar__cta">
+        <a href="contact.html" class="btn btn--primary">Get Support</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--primary">Get Support</a>
+  </div>
+
+  <!-- ── Page Hero ── -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="tag">Contact Us</span>
+      <h1>We're here to help</h1>
+      <p>Whether you have a question, need support, or want to bring our programs to your school or organization — we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- ── Contact Section ── -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <span class="tag">Get in Touch</span>
+          <h2>Talk to our team</h2>
+          <p>Our team is available Monday to Friday during regular business hours. We aim to respond to all inquiries within one business day.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">📍</div>
+            <div class="contact-detail__text">
+              <label>Our Address</label>
+              <p>263 Weller Ave, Kingston, ON K7K 2V4, Canada</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">📞</div>
+            <div class="contact-detail__text">
+              <label>Phone</label>
+              <a href="tel:+16135422949">(613) 542-2949</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">✉️</div>
+            <div class="contact-detail__text">
+              <label>Email</label>
+              <a href="mailto:info@kchc.ca">info@kchc.ca</a>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">🕐</div>
+            <div class="contact-detail__text">
+              <label>Office Hours</label>
+              <p>Monday – Friday: 8:30 am – 4:30 pm</p>
+            </div>
+          </div>
+
+          <!-- Note Box -->
+          <div style="background:var(--blue-pale);border:1px solid var(--blue-mid);border-radius:var(--radius-md);padding:20px 22px;margin-top:32px;">
+            <p style="font-size:0.85rem;color:var(--navy);font-weight:500;margin-bottom:6px;">🔒 Confidential &amp; Non-Judgmental</p>
+            <p style="font-size:0.83rem;color:var(--text-muted);font-weight:300;">All inquiries are treated with complete confidentiality. If you or a young person is in immediate danger, please call 911 or the Kids Help Phone at <strong>1-800-668-6868</strong>.</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h3>Send us a message</h3>
+          <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+
+          <div id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name <span style="color:#EF4444;">*</span></label>
+                <input type="text" id="firstName" name="firstName" placeholder="Jane" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name <span style="color:#EF4444;">*</span></label>
+                <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span style="color:#EF4444;">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jane.smith@email.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number <span style="color:var(--text-muted);font-weight:400;">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="(613) 555-0100" />
+            </div>
+
+            <div class="form-group">
+              <label for="reason">Reason for Contact <span style="color:#EF4444;">*</span></label>
+              <select id="reason" name="reason" required>
+                <option value="" disabled selected>Please select a reason…</option>
+                <option value="general">General Inquiry</option>
+                <option value="program">Program Information</option>
+                <option value="school">School / Organization Partnership</option>
+                <option value="support">Seeking Support</option>
+                <option value="parent">Parent / Caregiver Resources</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span style="color:#EF4444;">*</span></label>
+              <textarea id="message" name="message" placeholder="Tell us how we can help you…" required></textarea>
+            </div>
+
+            <div class="form-submit">
+              <span class="form-note">
+                ✱ Required fields. Your privacy is protected.
+              </span>
+              <button type="button" class="btn btn--primary" id="submitBtn" onclick="handleSubmit()">
+                Send Message &nbsp;→
+              </button>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              ✅ &nbsp;Thank you for reaching out! We'll be in touch within one business day.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Map Placeholder ── -->
+  <section class="section section--alt" style="padding:56px 0;">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:28px;">
+        <span class="tag">Find Us</span>
+        <h2>Visit our centre</h2>
+        <p>We're located in the heart of Kingston, easily accessible by public transit and with parking available.</p>
+      </div>
+
+      <div style="background:var(--blue-mid);border:1px solid var(--blue);border-radius:var(--radius-lg);height:260px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;overflow:hidden;position:relative;">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,var(--blue-pale) 0%,var(--blue-mid) 100%);opacity:0.6;"></div>
+        <div style="position:relative;z-index:1;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:12px;">📍</div>
+          <p style="font-weight:600;color:var(--navy);font-size:1rem;margin-bottom:4px;">263 Weller Ave, Kingston, ON K7K 2V4</p>
+          <a href="https://maps.google.com/?q=263+Weller+Ave+Kingston+ON" target="_blank" rel="noopener" class="btn btn--ghost" style="margin-top:12px;font-size:0.85rem;padding:10px 20px;">
+            Open in Google Maps →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <div class="footer__logo-mark">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <div class="footer__logo-text">
+              Kingston Community Health Centers
+              <small>Youth Safety &amp; Awareness</small>
+            </div>
+          </div>
+          <p>Empowering youth and families in Kingston, Ontario with the knowledge and support to navigate online spaces safely.</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="about.html">Online Grooming</a></li>
+            <li><a href="about.html">Coercive Control</a></li>
+            <li><a href="about.html">Digital Boundaries</a></li>
+            <li><a href="about.html">Parent Resources</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <address>
+            263 Weller Ave<br/>
+            Kingston, ON K7K 2V4<br/>
+            Canada<br/><br/>
+            <a href="tel:+16135422949">(613) 542-2949</a><br/>
+            <a href="mailto:info@kchc.ca">info@kchc.ca</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2025 Kingston Community Health Centers. All rights reserved.</p>
+        <p>Serving Kingston &amp; surrounding communities.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    document.addEventListener('click', (e) => {
+      if (!hamburger.contains(e.target) && !mobileNav.contains(e.target)) {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', false);
+      }
+    });
+
+    // Form submission
+    function handleSubmit() {
+      const firstName = document.getElementById('firstName').value.trim();
+      const lastName  = document.getElementById('lastName').value.trim();
+      const email     = document.getElementById('email').value.trim();
+      const reason    = document.getElementById('reason').value;
+      const message   = document.getElementById('message').value.trim();
+
+      // Simple validation
+      if (!firstName || !lastName || !email || !reason || !message) {
+        alert('Please fill in all required fields before submitting.');
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Simulate submission
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+      btn.style.opacity = '0.7';
+
+      setTimeout(() => {
+        document.getElementById('formSuccess').classList.add('visible');
+        btn.textContent = 'Sent ✓';
+        btn.style.background = '#059669';
+        btn.style.borderColor = '#059669';
+
+        // Reset fields
+        ['firstName','lastName','email','phone','message'].forEach(id => {
+          document.getElementById(id).value = '';
+        });
+        document.getElementById('reason').selectedIndex = 0;
+      }, 900);
+    }
+  </script>
+</body>
+</html>
